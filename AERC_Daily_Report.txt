@@ -1,0 +1,10 @@
+===== AERC DAILY REPORT =====
+Accident Emergency Response Coordinator
+
+Total registered accidents: 5
+Pending accidents: 0
+Assigned accidents: 3
+Completed accidents: 2
+Low severity: 1
+Medium severity: 2
+Critical severity: 2

@@ -1,0 +1,52 @@
+{
+  "accidents": [
+    {
+      "id": 1001,
+      "location": "Islamabad",
+      "severity": 3,
+      "status": 1
+    },
+    {
+      "id": 1002,
+      "location": "Rawalpindi",
+      "severity": 2,
+      "status": 1
+    },
+    {
+      "id": 1003,
+      "location": "Lahore",
+      "severity": 1,
+      "status": 1
+    },
+    {
+      "id": 1004,
+      "location": "Karachi",
+      "severity": 2,
+      "status": 2
+    },
+    {
+      "id": 1005,
+      "location": "Sindh",
+      "severity": 3,
+      "status": 2
+    }
+  ],
+  "next_id": 1006,
+  "ambulances": [
+    {
+      "id": 1,
+      "status": 1,
+      "accident_id": 1001
+    },
+    {
+      "id": 2,
+      "status": 1,
+      "accident_id": 1002
+    },
+    {
+      "id": 3,
+      "status": 1,
+      "accident_id": 1003
+    }
+  ]
+}
